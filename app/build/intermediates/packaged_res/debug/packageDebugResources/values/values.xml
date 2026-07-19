@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#00A884</color>
+    <color name="bubble_me">#005C4B</color>
+    <color name="bubble_other">#1F2C34</color>
+    <color name="chat_bg">#0B141A</color>
+    <color name="info_text">#8696A0</color>
+    <color name="input_bg">#1F2C34</color>
+    <color name="text_light">#E9EDEF</color>
+    <color name="text_secondary">#8696A0</color>
+    <string name="app_name">TcpChat</string>
+    <style name="Base.Theme.TcpChat" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="Theme.TcpChat" parent="Base.Theme.TcpChat"/>
+</resources>
